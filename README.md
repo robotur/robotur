@@ -28,7 +28,6 @@ HC Haven Sakarya 2nd place
 100+ hours in luau development   
 .. and counting    
 
-HACK CLUB BUILDER
 <img src="./footer.png" alt="description of image" width="280" />
 
 
