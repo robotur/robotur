@@ -1,16 +1,14 @@
-## Hi there 👋
+### TAISO
+Portable hardware synthesizer focused on MIDI and synthesis.
 
-<!--
-**robotur/robotur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Focus
+* Electronics and circuit assembly
+* Synthesis and audio hardware
+* Operating system and ISO customization
 
-Here are some ideas to get you started:
+### Robotics
+* Electronics Lead, FRC Team 9468 (electronics, wiring, and code)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Activity
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=robotur&show_icons=true&include_all_commits=true&theme=dark&hide_border=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=robotur&theme=dark&hide_border=true)
