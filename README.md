@@ -1,5 +1,5 @@
 
-**stuff i've made**
+**stuff i've made**   
 *TAISO* portable synthesizer
 
 leadership experience:     
