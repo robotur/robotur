@@ -28,7 +28,7 @@ HC Haven Sakarya 2nd place
 100+ hours in luau development   
 .. and counting    
 
-<img src="./footer.png" alt="description of image" width="400" />
+<img src="./footer.png" alt="description of image" width="280" />
 
 
 `Python` · `Luau` · `Rust`
