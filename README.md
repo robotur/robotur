@@ -1,6 +1,5 @@
 
 i'm a generalist builder   
-*i dont like to rely on other ppl*
 
 **stuff i've made**   
    
