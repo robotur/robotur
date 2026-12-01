@@ -1,5 +1,5 @@
-# i do my thing, just do yours & everything will be better
 
+**stuff i've made**
 *TAISO* portable synthesizer
 
 leadership experience:     
