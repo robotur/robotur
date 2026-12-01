@@ -1,15 +1,31 @@
 
+i'm a generalist builder
+*i dont like to rely on other ppl*
+
 **stuff i've made**   
-*TAISO* portable synthesizer
+   
+*TAISO* portable synthesizer [WIP]
+*FRC Shooter subsystem* for REBUILT. 3D printed
+*Computer vision* in python to control Windows with hand gestures // used object detection with LIDAR for a highway crash protection system [prototype]
+*FTC knockoff comp robot build* fully decked out drivetrain electronics & communication
+*Spark of Zenibako* story game [WIP]*
+*5 Arduino bots* for meb-robo comp  (maze solver & sumo bots). CAD'd the bots chassis', did electronics & algorithms
+*Bench & OS* i use custom ISOs to save 'unusable' computers w/ linux or extremely cut down windows versions
+
 
 leadership experience:     
   *FRC 9468* electronics lead & ex software lead,
-	
-  i taught robotics to 20+ students & mentored their teams @ various regional robot comps
+	i taught robotics to 20+ students & mentored their teams @ various regional robot comps
 
-*Bench & OS* i use custom ISOs to save 'unusable' computers w/ linux & extreme windows versions
 
 
 interned @ REPKON
+HC Haven Sakarya 2nd place
+
+200+ hours in electronics
+100+ hours in Solidworks
+100+ hours in luau development
+.. and counting
+
 
 `Python` · `Luau` · `Rust`
