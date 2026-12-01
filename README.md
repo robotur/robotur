@@ -2,7 +2,7 @@
 
 *TAISO* portable synthesizer
 
-leadership experience:
+leadership experience:     
   *FRC 9468* electronics lead & ex software lead,
 	
   i taught robotics to 20+ students & mentored their teams @ various regional robot comps
