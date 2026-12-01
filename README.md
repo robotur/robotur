@@ -1,4 +1,4 @@
-#just do your thing man
+# i do my thing, just do yours & everything will be better
 
 **TAISO** — portable synthesizer 
 
