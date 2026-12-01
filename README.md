@@ -29,5 +29,7 @@ HC Haven Sakarya 2nd place
 100+ hours in luau development   
 .. and counting    
 
+![HACK CLUB BUILDER](./footer.png)
+
 
 `Python` · `Luau` · `Rust`
