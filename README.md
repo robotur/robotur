@@ -10,4 +10,4 @@ i taught robotics to 20+ students & mentored their teams @ various regional robo
 
 *Bench & OS* — building instruments, tweaking audio/visual mood in games, stripping down OS installs and ISOs.
 
-`Python` · `Luau` · learning `Rust`
+`Python` · `Luau` · `Rust`
